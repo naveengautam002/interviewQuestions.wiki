@@ -1,4 +1,4 @@
-### 17 July 
+
 1. java8,
 2. interface
 3. functional interface
