@@ -1,0 +1,10 @@
+
+1. (101) Symmetric Tree (Easy)
+2. (102) Binary Tree Level Order Traversal (Medium)
+3. (107) Binary Tree Level Order Traversal II (Easy)
+4. (103) Binary Tree Zigzag Level Order Traversal (Medium)
+5. (637) Average of Levels in Binary Tree (Easy)
+6. (111) Minimum Depth of Binary Tree (Easy)
+7. (104) Maximum Depth of Binary Tree (Easy)
+8. (116) Populating Next Right Pointers in Each Node (Medium)
+9. (199) Binary Tree Right Side View (Medium)
