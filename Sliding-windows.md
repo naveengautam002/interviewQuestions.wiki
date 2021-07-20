@@ -1,6 +1,6 @@
 
 1.  (209) Minim Size Subarray Sum (Medium)
-2,  (904) Fruit Into Baskets (Medium)
+2.  (904) Fruit Into Baskets (Medium)
 3.  (3) Longest Substring Without Repeating Characters (Medium)
 4.  (1004) Max Consecutive Ones III (Medium)
 5.  (567) Permutation in String (Medium)
