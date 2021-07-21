@@ -1,7 +1,7 @@
 
 1. (150) Evaluate Reverse Polish Notation (Medium)
-2. (496) Next Greater Element I (Easy)
-3. (503) Next Greater Element II (Medium)
+2. (496) Next Greater Element I (Easy) DONE
+3. (503) Next Greater Element II (Medium) DONE
 4. (901) Online Stock Span (Medium)
 5. (581) Shortest Unsorted Continuous Subarray (Easy)  
 6. (42) Trapping Rain Water (Hard)
