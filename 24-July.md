@@ -7,14 +7,14 @@
    * inheritance
 
 2. Design pattern
-  1.SingleTon
-  2. Factory Abstract Method
-  3. Factory Method
-  4. Builder
-  5. Adapter
-  6. Decorator
-  7. Stractegy
+  * SingleTon
+  * Factory Abstract Method
+  * Factory Method
+  * Builder
+  * Adapter
+  * Decorator
+  * Stractegy
 
 3. SOLID Principle
 4. Design Practice
-  1. Chess
+  * Chess
