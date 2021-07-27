@@ -1,0 +1,3 @@
+Creational Design Patter 
+1. SingleTone -> https://gist.github.com/PiyushMittl/ab105ca8220010365e66e9d16c0b3d72
+2. 
